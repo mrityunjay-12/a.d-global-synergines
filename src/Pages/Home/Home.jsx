@@ -19,8 +19,10 @@ export default function Home() {
       >
         <div className=" flex flex-col md:flex-row items-center justify-between px-6 md:px-20">
           {/* LEFT TEXT SECTION */}
-          <div className="md:w-1/2 space-y-6 mb:text-center text-xl sm:text-2xl md:text-3xl">
-            <h3 className="text-3xl leading-tight">ABOUT US</h3>
+          <div className="md:w-1/2 space-y-6 text-center md:text-left">
+            <h3 className="text-xl sm:text-2xl md:text-3xl  leading-tight">
+              ABOUT US
+            </h3>
 
             <p className="text-gray-700 text-base leading-relaxed">
               At A. D. Global Synergies Private Limited, we pride ourselves on
