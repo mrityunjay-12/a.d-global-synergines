@@ -12,7 +12,7 @@ export default function ParallaxSection() {
 
       {/* Content */}
       <div className="relative z-10 max-w-4xl text-white">
-        <h2 className="text-2xl md:text-3xl font-semibold mb-4">
+        <h2 className="text-xl sm:text-2xl md:text-3xl font-semibold mb-4">
           ELASTO Multiseal - Rubberised Liquid Membrane
         </h2>
         <p className="text-sm md:text-base leading-relaxed">

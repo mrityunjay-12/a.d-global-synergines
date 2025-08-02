@@ -36,7 +36,7 @@ export default function PillarsSection() {
     <section className="py-16">
       <div className="container mx-auto text-center">
         {/* Heading */}
-        <h2 className="text-4xl tracking-wide uppercase mb-16 relative flex items-center justify-center">
+        <h2 className="text-xl sm:text-2xl md:text-3xl tracking-wide leading-tight uppercase mb-16 relative flex items-center justify-center">
           <span className="border-t border-gray-300 w-12 mr-3 hidden md:inline-block"></span>
           From Concept to Completion: Defining Our Pillars
           <span className="border-t border-gray-300 w-12 ml-3 hidden md:inline-block"></span>

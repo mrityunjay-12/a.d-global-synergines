@@ -21,8 +21,9 @@ export default function LuxuryPropertiesSlider() {
     >
       {/* Heading */}
       <h2
-        className="text-4xl tracking-wide uppercase mb-16 relative flex items-center justify-center"
-        data-aos="fade-down" // separate animation
+        className="text-xl sm:text-2xl md:text-3xl tracking-wide uppercase mb-10 md:mb-16 
+        relative flex items-center justify-center px-4 text-center"
+        data-aos="fade-down"
         data-aos-delay="100"
       >
         Explore Our Luxury Properties in the UAE

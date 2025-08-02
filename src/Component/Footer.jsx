@@ -59,7 +59,7 @@ export default function Footer() {
         {/* Bottom Section */}
         <div className="flex flex-col md:flex-row items-center justify-between border-t border-gray-200 pt-6">
           <p className="text-gray-500 text-sm">
-            © 2025. Sobha Realty, All rights reserved.
+            © 2025. A.D. GLOBAL SYNERGIES, All rights reserved.
           </p>
           <div className="flex space-x-4 mt-4 md:mt-0">
             <FaFacebookF className="text-gray-600 cursor-pointer hover:text-gray-800" />
